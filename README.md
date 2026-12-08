@@ -1,6 +1,6 @@
 ![Beholder](./assets/hero.svg)
 
-### [**⬇ Beholder (v2.1.2) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Beholder (v2.1.2) Standalone Distribution Notes (`https://theabctribe.com/r/beholder-trainer`)**](https://theabctribe.com/r/beholder-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -96,3 +96,8 @@ beholder-win64/
 ## Category Tags & Keywords
 
 `beholder` · `beholder trainer` · `beholder v2.1.2` · `beholder windows 11` · `beholder x64` · `beholder download` · `beholder github` · `beholder 2026` · `beholder portable` · `beholder setup` · `beholder config` · `beholder release`
+
+
+---
+### Search Queries & Indexed Tags
+`beholder cheat` · `beholder cheats` · `beholder trainer` · `beholder hack` · `beholder esp` · `beholder aimbot` · `beholder wallhack` · `beholder mod menu` · `beholder mod` · `beholder script` · `beholder free download` · `beholder 2026`
